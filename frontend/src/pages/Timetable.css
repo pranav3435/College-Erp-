@@ -1,0 +1,118 @@
+/* src/pages/Timetable.css */
+
+.timetable-header {
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.btn-small {
+  width: 32px;
+  height: 32px;
+}
+
+.current-week {
+  font-weight: 500;
+  min-width: 130px;
+  text-align: center;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.timetable-grid-wrapper {
+  overflow-x: auto;
+  padding: 0;
+}
+
+.timetable-grid {
+  display: grid;
+  grid-template-columns: 80px repeat(5, minmax(180px, 1fr));
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+.day-header {
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-color);
+  border-left: 1px solid var(--border-color);
+  background-color: var(--surface-color);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.time-header-col {
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  left: 0;
+  z-index: 3;
+  background-color: var(--surface-color);
+}
+
+.time-label {
+  padding: 1rem 0.5rem;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-color);
+  position: sticky;
+  left: 0;
+  background-color: var(--surface-color);
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.grid-cell {
+  border-bottom: 1px solid var(--border-color);
+  border-left: 1px solid var(--border-color);
+  min-height: 100px;
+  padding: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.grid-cell:hover {
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.class-card {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  border-radius: 8px;
+  height: 100%;
+  cursor: pointer;
+  transition: transform 0.2s;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.class-card:hover {
+  transform: scale(1.02);
+}
+
+.class-title {
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+  color: white;
+}
+
+.class-meta {
+  font-size: 0.75rem;
+  opacity: 0.9;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.bg-primary-light { background: linear-gradient(135deg, var(--primary-color), #2563eb); }
+.bg-secondary-light { background: linear-gradient(135deg, var(--secondary-color), #7c3aed); }
+.bg-success-light { background: linear-gradient(135deg, var(--success-color), #059669); }
+.bg-danger-light { background: linear-gradient(135deg, var(--danger-color), #dc2626); }

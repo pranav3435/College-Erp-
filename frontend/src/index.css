@@ -1,0 +1,18 @@
+/* PVG Brand Tokens */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --erp-primary: #003A6A;
+  --erp-primary-dark: #002650;
+  --erp-primary-light: #004e8f;
+  --erp-accent: #72acdc;
+  --erp-dark: #2D2D2D;
+  --erp-font: 'Poppins', sans-serif;
+}
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: var(--erp-font);
+}
